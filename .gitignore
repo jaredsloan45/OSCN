@@ -9,6 +9,7 @@ html/
 *.txt
 *.log
 *.gz
+*.csv
 *.json
 
 # Python
